@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="./banner-soft.svg" alt="BONY — Working smarter with AI" width="100%">
 
