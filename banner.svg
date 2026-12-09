@@ -1,41 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="BONY — Working smarter with AI">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f1226"/>
-      <stop offset="100%" stop-color="#1b1f3b"/>
+      <stop offset="0%" stop-color="#fbfaff"/>
+      <stop offset="100%" stop-color="#f3f6fb"/>
     </linearGradient>
     <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="60"/>
+      <feGaussianBlur stdDeviation="70"/>
     </filter>
-    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#c9d4ff"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
-    </pattern>
     <clipPath id="round"><rect width="1200" height="300" rx="24"/></clipPath>
     <style>
-      .b1 { animation: f1 14s ease-in-out infinite alternate; }
-      .b2 { animation: f2 18s ease-in-out infinite alternate; }
-      .b3 { animation: f3 16s ease-in-out infinite alternate; }
-      @keyframes f1 { to { transform: translate(120px, 40px); } }
-      @keyframes f2 { to { transform: translate(-140px, -30px); } }
-      @keyframes f3 { to { transform: translate(80px, -50px); } }
+      .b1 { animation: f1 24s ease-in-out infinite alternate; }
+      .b2 { animation: f2 28s ease-in-out infinite alternate; }
+      .b3 { animation: f3 26s ease-in-out infinite alternate; }
+      @keyframes f1 { to { transform: translate(60px, 20px); } }
+      @keyframes f2 { to { transform: translate(-70px, -15px); } }
+      @keyframes f3 { to { transform: translate(40px, -25px); } }
       @media (prefers-reduced-motion: reduce) { .b1, .b2, .b3 { animation: none; } }
     </style>
   </defs>
 
   <g clip-path="url(#round)">
     <rect width="1200" height="300" fill="url(#bg)"/>
-    <g filter="url(#blur)" opacity="0.85">
-      <circle class="b1" cx="220" cy="80" r="170" fill="#7c5cff"/>
-      <circle class="b2" cx="980" cy="230" r="190" fill="#ff7a59"/>
-      <circle class="b3" cx="640" cy="320" r="150" fill="#22c1c3"/>
+    <g filter="url(#blur)" opacity="0.55">
+      <circle class="b1" cx="240" cy="90" r="170" fill="#d9d2ff"/>
+      <circle class="b2" cx="960" cy="220" r="180" fill="#ffe0d4"/>
+      <circle class="b3" cx="620" cy="300" r="150" fill="#cdeef0"/>
     </g>
-    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="24" fill="none" stroke="#e6e9f2"/>
 
-    <text x="600" y="150" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="96" font-weight="800" letter-spacing="12" fill="url(#txt)">BONY</text>
-    <text x="600" y="205" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="6" fill="#dfe5ff" fill-opacity="0.85">WORKING SMARTER WITH AI</text>
+    <text x="600" y="152" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="84" font-weight="700" letter-spacing="10" fill="#2e3350">BONY</text>
+    <text x="600" y="200" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="500" letter-spacing="6" fill="#6b7290">WORKING SMARTER WITH AI</text>
   </g>
 </svg>
