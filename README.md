@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./banner.svg" alt="BONY — Working smarter with AI" width="100%">
+
 # Hi, I'm BONY 👋
 
 **AI와 함께 업무를 더 똑똑하게**<br>
